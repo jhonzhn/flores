@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para ti 🌻</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+
+    <div id="petals"></div>
+
+
+    <audio id="music" loop>
+
+        <source
+            src="music/nuestra-cancion.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+    <section
+        class="page active"
+        id="page1"
+    >
+
+        <div class="background-glow"></div>
+
+        <div class="page-content">
+
+            <div class="date">
+                21 DE SEPTIEMBRE
+            </div>
+
+
+            <div class="flower-big">
+                🌻
+            </div>
+
+
+            <h1>
+
+                Hoy quería regalarte
+                <span>flores...</span>
+
+            </h1>
+
+
+            <p class="hero-text">
+
+                Pero terminé pensando que podía
+                hacer algo un poquito más especial
+                para ti.
+
+            </p>
+
+
+            <button
+                class="next-button"
+                onclick="nextPage()"
+            >
+
+                Tengo algo para ti
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section
+        class="page"
+        id="page2"
+    >
+
+        <div class="page-content letter-page">
+
+            <div class="mini-label">
+                SOLO PARA TI
+            </div>
+
+
+            <h2>
+                Déjame decirte algo...
+            </h2>
+
+
+            <div class="letter-card">
+
+
+                <p>
+
+                    Si estás leyendo esto,
+                    probablemente ya te diste cuenta
+                    de que hice todo esto pensando
+                    en ti.
+
+                </p>
+
+
+                <p>
+
+                    No quería simplemente mandarte
+                    un mensaje diciendo "feliz día"
+                    y ya.
+
+                </p>
+
+
+                <p>
+
+                    Quería darte algo que tuviera
+                    un poquito más de mí.
+
+                </p>
+
+
+                <p>
+
+                    Algo que pudiera decirte,
+                    aunque sea por un momento,
+                    lo mucho que me gusta tenerte
+                    en mi vida.
+
+                </p>
+
+
+                <div class="signature">
+
+                    Mi niña Hermosa
+
+                    <br>
+
+                    <span>
+                        Te quiero
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+            <button
+                class="next-button dark-button"
+                onclick="nextPage()"
+            >
+
+                Quiero enseñarte algo
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section
+        class="page dark-page"
+        id="page3"
+    >
+
+        <div class="page-content">
+
+            <div class="mini-label">
+                Y AHORA...
+            </div>
+
+
+            <h2>
+                Algunas cosas que me encantan de ti
+            </h2>
+
+
+            <p class="page-description">
+
+                Que me vuelven loco
+
+            </p>
+
+
+            <div class="reasons-grid">
+
+
+                <div
+                    class="reason-card"
+                    onclick="openReason(1)"
+                >
+
+                    <div class="reason-icon">
+                        🌻
+                    </div>
+
+                    <h3>
+                        Tu sonrisa
+                    </h3>
+
+                    <p>
+                        Hay algo en ella...
+                    </p>
+
+                </div>
+
+
+
+                <div
+                    class="reason-card"
+                    onclick="openReason(2)"
+                >
+
+                    <div class="reason-icon">
+                        🌼
+                    </div>
+
+                    <h3>
+                        Tu forma de ser
+                    </h3>
+
+                    <p>
+                        Eso que te hace tú.
+                    </p>
+
+                </div>
+
+
+
+                <div
+                    class="reason-card"
+                    onclick="openReason(3)"
+                >
+
+                    <div class="reason-icon">
+                        💛
+                    </div>
+
+                    <h3>
+                        Cómo me haces sentir
+                    </h3>
+
+                    <p>
+                        Difícil de explicar.
+                    </p>
+
+                </div>
+
+
+
+                <div
+                    class="reason-card"
+                    onclick="openReason(4)"
+                >
+
+                    <div class="reason-icon">
+                        ✨
+                    </div>
+
+                    <h3>
+                        Tus pequeños detalles
+                    </h3>
+
+                    <p>
+                        Esas cosas que quizás no notas.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+            <button
+                class="next-button"
+                onclick="nextPage()"
+            >
+
+                Hay algo más
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <section
+        class="page photos-page"
+        id="page4"
+    >
+
+        <div class="page-content">
+
+            <div class="mini-label">
+                Y SÍ...
+            </div>
+
+
+            <h2>
+
+                También quería decirte
+                que eres preciosa.
+
+            </h2>
+
+
+            <p class="page-description">
+
+                Podría decírtelo directamente,
+                pero creo que estas fotos
+                hacen bastante bien el trabajo.
+
+            </p>
+
+
+            <div class="photos-container">
+
+
+                <div class="photo photo-one">
+
+                    <img
+                        src="img/foto1.jpg"
+                        alt="Foto de ella"
+                    >
+
+                </div>
+
+
+                <div class="photo photo-two">
+
+                    <img
+                        src="img/foto2.jpg"
+                        alt="Foto de ella"
+                    >
+
+                </div>
+
+
+                <div class="photo photo-three">
+
+                    <img
+                        src="img/foto3.jpg"
+                        alt="Foto de ella"
+                    >
+
+                </div>
+
+
+                <div class="photo photo-four">
+
+                    <img
+                        src="img/foto4.jpg"
+                        alt="Foto de ella"
+                    >
+
+                </div>
+
+
+            </div>
+
+
+            <p class="photo-bottom-text">
+
+                Me encantas🌻
+
+            </p>
+
+
+            <button
+                class="next-button"
+                onclick="nextPage()"
+            >
+
+                Hay algo más
+
+                <span>→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <section
+        class="page surprise-page"
+        id="page5"
+    >
+
+        <div class="page-content surprise-content">
+
+
+            <div class="surprise-flower">
+                🌻
+            </div>
+
+
+            <div class="mini-label">
+                ESPERA...
+            </div>
+
+
+            <h2>
+
+                Todavía me falta
+                decirte una cosa.
+
+            </h2>
+
+
+            <p class="page-description">
+
+                Y creo que esta es probablemente
+                la parte que más quería hacer.
+
+            </p>
+
+
+            <button
+                class="surprise-button"
+                onclick="openSurprise()"
+            >
+
+                Abrir sorpresa 💛
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+
+    <section
+        class="page final-page"
+        id="page6"
+    >
+
+        <div class="final-glow"></div>
+
+
+        <div class="page-content final-content">
+
+
+            <div class="final-flower">
+                🌻
+            </div>
+
+
+            <div class="mini-label">
+                PARA TI
+            </div>
+
+
+            <h2>
+
+                Feliz Día de las
+                <span>Flores Amarillas</span>
+
+            </h2>
+
+
+            <div class="final-letter">
+
+
+                <p>
+
+                    Amor
+
+                </p>
+
+
+                <p>
+
+                    quizá una página no sea
+                    la forma más común de regalar
+                    flores...
+
+                </p>
+
+
+                <p>
+
+                    pero quería hacer algo que
+                    fuera solamente para ti.
+
+                </p>
+
+
+                <p>
+
+                    Algo que pudiera guardar
+                    un poquito de todo lo que
+                    me haces sentir.
+
+                </p>
+
+
+                <p>
+
+                    Gracias por ser tú,
+                    por tu forma de ser,
+                    por tu sonrisa y por esos
+                    pequeños detalles que quizá
+                    ni siquiera sabes que me encantan.
+
+                </p>
+
+
+                <p>
+
+                    Espero que estas flores,
+                    aunque sean digitales,
+                    puedan recordarte algo:
+
+                </p>
+
+
+                <p class="final-highlight">
+
+                    eres alguien muy especial para mí. 💛
+
+                </p>
+
+
+                <div class="final-signature">
+
+                    Te amo!
+
+                
+
+                </div>
+
+
+            </div>
+
+
+            <div class="final-flowers">
+
+                🌻 🌼 🌻 🌼 🌻
+
+            </div>
+
+            <button
+    class="home-button"
+    onclick="goHome()"
+>
+    ↶ Volver al inicio
+    
+</button>
+
+        </div>
+
+    </section>
+
+
+    <div
+        id="reasonModal"
+        class="modal"
+    >
+
+        <div class="modal-box">
+
+
+            <button
+                class="close-modal"
+                onclick="closeReason()"
+            >
+
+                ×
+
+            </button>
+
+
+            <div
+                id="reasonModalIcon"
+                class="modal-icon"
+            >
+
+                🌻
+
+            </div>
+
+
+            <h2 id="reasonModalTitle">
+                Tu sonrisa
+            </h2>
+
+
+            <p id="reasonModalText">
+                ...
+            </p>
+
+
+            <button
+                class="modal-button"
+                onclick="closeReason()"
+            >
+
+                💛
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

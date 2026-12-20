@@ -1,0 +1,1057 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+}
+
+
+body {
+
+    font-family: "DM Sans", sans-serif;
+
+    background: #11110f;
+
+    color: white;
+
+}
+
+
+
+.page {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    min-height: 600px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px 25px;
+
+    overflow-y: auto;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: scale(1.03);
+
+    transition:
+        opacity .7s ease,
+        transform .7s ease,
+        visibility .7s;
+
+}
+
+
+.page.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: scale(1);
+
+}
+
+
+.page-content {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    text-align: center;
+
+}
+
+
+
+#page1 {
+
+    background:
+
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(255, 204, 50, .10),
+            transparent 50%
+        ),
+
+        #11110f;
+
+}
+
+
+.dark-page {
+
+    background: #11110f;
+
+}
+
+
+.photos-page {
+
+    background: #f5f0e5;
+
+    color: #222;
+
+}
+
+
+.surprise-page {
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(255, 205, 60, .18),
+            transparent 50%
+        ),
+
+        #11110f;
+
+}
+
+
+.final-page {
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            rgba(255, 208, 60, .25),
+            transparent 45%
+        ),
+
+        #0f0f0d;
+
+}
+
+
+
+h1,
+h2 {
+
+    font-family: "Caveat", cursive;
+
+    font-weight: 600;
+
+}
+
+
+h1 {
+
+    font-size: clamp(
+        55px,
+        9vw,
+        105px
+    );
+
+    line-height: .85;
+
+    margin-bottom: 30px;
+
+}
+
+
+h1 span {
+
+    color: #ffd447;
+
+}
+
+
+h2 {
+
+    font-size: clamp(
+        45px,
+        7vw,
+        75px
+    );
+
+    line-height: .9;
+
+    margin-bottom: 25px;
+
+}
+
+
+.mini-label {
+
+    color: #ffd447;
+
+    font-size: 12px;
+
+    letter-spacing: 5px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+}
+
+
+.date {
+
+    color: #ffd447;
+
+    letter-spacing: 5px;
+
+    font-size: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero-text {
+
+    color: #aaa;
+
+    max-width: 500px;
+
+    margin: 0 auto 35px;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+}
+
+
+.page-description {
+
+    color: #999;
+
+    max-width: 600px;
+
+    margin: 0 auto 35px;
+
+    line-height: 1.8;
+
+}
+
+
+
+.flower-big {
+
+    font-size: 90px;
+
+    margin-bottom: 25px;
+
+    animation:
+        floatingFlower
+        3s
+        ease-in-out
+        infinite;
+
+}
+
+
+@keyframes floatingFlower {
+
+    0%,
+    100% {
+
+        transform:
+            translateY(0)
+            rotate(-5deg);
+
+    }
+
+    50% {
+
+        transform:
+            translateY(-12px)
+            rotate(5deg);
+
+    }
+
+}
+
+
+
+.next-button {
+
+    border: none;
+
+    padding: 15px 25px;
+
+    border-radius: 50px;
+
+    background: #ffd447;
+
+    color: #18160d;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: .3s;
+
+}
+
+
+.next-button span {
+
+    margin-left: 10px;
+
+    font-size: 18px;
+
+}
+
+
+.next-button:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 35px
+        rgba(255, 212, 71, .25);
+
+}
+
+
+
+.letter-page {
+
+    max-width: 850px;
+
+}
+
+
+.letter-card {
+
+    background: #fff9ed;
+
+    color: #28251c;
+
+    max-width: 720px;
+
+    margin: 0 auto;
+
+    padding: 50px;
+
+    border-radius: 5px;
+
+    text-align: left;
+
+    box-shadow:
+        0 25px 70px
+        rgba(0, 0, 0, .3);
+
+}
+
+
+.letter-card p {
+
+    font-family: "Caveat", cursive;
+
+    font-size: 27px;
+
+    line-height: 1.45;
+
+    margin-bottom: 22px;
+
+}
+
+
+.signature {
+
+    font-family: "Caveat", cursive;
+
+    font-size: 25px;
+
+    margin-top: 30px;
+
+}
+
+
+.signature span {
+
+    color: #9d7718;
+
+}
+
+
+
+.reasons-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+
+    margin: 35px auto;
+
+    max-width: 900px;
+
+}
+
+
+.reason-card {
+
+    background: #1c1c18;
+
+    border: 1px solid #33332e;
+
+    border-radius: 20px;
+
+    padding: 30px 20px;
+
+    cursor: pointer;
+
+    transition: .35s;
+
+}
+
+
+.reason-card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #ffd447;
+
+    background: #222119;
+
+}
+
+
+.reason-icon {
+
+    font-size: 45px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.reason-card h3 {
+
+    margin-bottom: 8px;
+
+}
+
+
+.reason-card p {
+
+    color: #777;
+
+    font-size: 13px;
+
+}
+
+
+
+.photos-page {
+
+    overflow-y: auto;
+
+}
+
+
+.photos-container {
+
+    width: 100%;
+
+    max-width: 800px;
+
+    margin: 20px auto 15px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+}
+
+
+.photo {
+
+    background: white;
+
+    padding: 8px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(0, 0, 0, .15);
+
+    transition: .4s;
+
+}
+
+
+.photo img {
+
+    width: 100%;
+
+    aspect-ratio: 1 / 1.2;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+.photo-one {
+
+    transform: rotate(-4deg);
+
+}
+
+
+.photo-two {
+
+    transform: rotate(3deg);
+
+}
+
+
+.photo-three {
+
+    transform: rotate(-2deg);
+
+}
+
+
+.photo-four {
+
+    transform: rotate(4deg);
+
+}
+
+
+.photo:hover {
+
+    transform:
+        rotate(0deg)
+        scale(1.05)
+        translateY(-8px);
+
+    z-index: 5;
+
+}
+
+
+.photo-bottom-text {
+
+    font-family: "Caveat", cursive;
+
+    color: #927017;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.surprise-flower {
+
+    font-size: 100px;
+
+    margin-bottom: 25px;
+
+    animation:
+        floatingFlower
+        3s
+        infinite;
+
+}
+
+
+.surprise-button {
+
+    border: none;
+
+    background: #ffd447;
+
+    color: #18160d;
+
+    border-radius: 50px;
+
+    padding: 18px 35px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: .3s;
+
+}
+
+
+.surprise-button:hover {
+
+    transform: scale(1.06);
+
+    box-shadow:
+        0 10px 40px
+        rgba(255,212,71,.3);
+
+}
+
+
+
+.final-content {
+
+    max-width: 750px;
+
+}
+
+
+.final-flower {
+
+    font-size: 95px;
+
+    animation:
+        floatingFlower
+        3s
+        infinite;
+
+}
+
+
+.final-page h2 span {
+
+    color: #ffd447;
+
+}
+
+
+.final-letter {
+
+    max-width: 650px;
+
+    margin: 30px auto;
+
+}
+
+
+.final-letter p {
+
+    color: #aaa;
+
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+
+}
+
+
+.final-highlight {
+
+    font-family: "Caveat", cursive;
+
+    font-size: 34px;
+
+    color: #ffd447 !important;
+
+}
+
+
+.final-signature {
+
+    font-family: "Caveat", cursive;
+
+    font-size: 30px;
+
+    color: #fff;
+
+    margin-top: 35px;
+
+}
+
+
+.final-flowers {
+
+    font-size: 25px;
+
+    margin-top: 35px;
+
+    letter-spacing: 10px;
+
+}
+
+
+
+.modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        rgba(0,0,0,.75);
+
+    backdrop-filter:
+        blur(10px);
+
+    z-index: 2000;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+}
+
+
+.modal.active {
+
+    display: flex;
+
+}
+
+
+.modal-box {
+
+    background: #fff9ed;
+
+    color: #222;
+
+    width: 100%;
+
+    max-width: 500px;
+
+    padding: 50px 35px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    position: relative;
+
+}
+
+
+.close-modal {
+
+    position: absolute;
+
+    right: 20px;
+
+    top: 15px;
+
+    border: none;
+
+    background: none;
+
+    font-size: 32px;
+
+    cursor: pointer;
+
+    color: #777;
+
+}
+
+
+.modal-icon {
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.modal-box h2 {
+
+    font-size: 45px;
+
+}
+
+
+.modal-box p {
+
+    color: #666;
+
+    line-height: 1.8;
+
+}
+
+
+.modal-button {
+
+    margin-top: 25px;
+
+    border: none;
+
+    background: #ffd447;
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+}
+
+
+
+#petals {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 1500;
+
+    overflow: hidden;
+
+}
+
+
+.petal {
+
+    position: absolute;
+
+    top: -30px;
+
+    animation:
+        petalFall
+        linear
+        forwards;
+
+}
+
+
+@keyframes petalFall {
+
+    from {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+    }
+
+    to {
+
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+
+    }
+
+}
+
+
+
+.flying-heart {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 3000;
+
+    font-size: 25px;
+
+}
+
+
+@media(max-width: 800px) {
+
+    .page {
+
+        padding:
+            70px
+            20px
+            30px;
+
+    }
+
+
+    .reasons-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .photos-container {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        max-width: 500px;
+
+    }
+
+
+    .letter-card {
+
+        padding: 35px 25px;
+
+    }
+
+
+    .letter-card p {
+
+        font-size: 23px;
+
+    }
+
+}
+
+
+@media(max-width: 500px) {
+
+    .page {
+
+        align-items: flex-start;
+
+        padding-top: 70px;
+
+    }
+
+
+    h1 {
+
+        font-size: 58px;
+
+    }
+
+
+    h2 {
+
+        font-size: 48px;
+
+    }
+
+
+    .flower-big {
+
+        font-size: 70px;
+
+    }
+
+
+    .reasons-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 10px;
+
+    }
+
+
+    .reason-card {
+
+        padding: 20px 10px;
+
+    }
+
+
+    .reason-icon {
+
+        font-size: 35px;
+
+    }
+
+
+    .reason-card h3 {
+
+        font-size: 15px;
+
+    }
+
+
+    .reason-card p {
+
+        font-size: 11px;
+
+    }
+
+
+    .photos-container {
+
+        gap: 10px;
+
+    }
+
+
+    .final-highlight {
+
+        font-size: 28px;
+
+    }
+
+}
+
+.home-button {
+
+    margin-top: 25px;
+
+    padding: 10px 20px;
+
+    border: 1px solid rgba(255, 212, 71, .5);
+
+    background: transparent;
+
+    color: #aaa;
+
+    border-radius: 30px;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+.home-button:hover {
+
+    color: #ffd447;
+
+    border-color: #ffd447;
+
+    transform: translateY(-2px);
+
+}
