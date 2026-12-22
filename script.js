@@ -133,48 +133,48 @@ const reasons = {
 
     1: {
 
-        icon: "🌻",
+        icon: "lily-mixed",
 
-        title: "Tu sonrisa",
+        title: "O seu sorriso",
 
         text:
-            "Hay algo en tu sonrisa que no sé explicar. Simplemente me gusta. Y probablemente tú ni siquiera te das cuenta del efecto que tiene."
+            "Eu amo fazer de tudo para ver o seu sorriso; ele me faz sentir o homem mais feliz domundo"
 
     },
 
 
     2: {
 
-        icon: "🌼",
+        icon: "lily-white",
 
-        title: "Tu forma de ser",
+        title: "Os seus olhos",
 
         text:
-            "Me gusta esa forma tuya de ser, esas pequeñas cosas que te hacen diferente y que hacen que seas simplemente tú."
+            "Seus olhos são o reflexo da sua alma — e, quando estão sob a luz do sol, mostram o quão linda ela é."
 
     },
 
 
     3: {
 
-        icon: "💛",
+        icon: "heart",
 
-        title: "Cómo me haces sentir",
+        title: "Como você me faz sentir",
 
         text:
-            "Contigo hay momentos en los que simplemente me siento bien. Y creo que eso dice muchísimo más de lo que podría explicar con palabras."
+            "Você me acalma e me faz alguém melhor só por estar na minha vida. Sou muito grato a você, meu mor."
 
     },
 
 
     4: {
 
-        icon: "✨",
+        icon: "sparkles",
 
-        title: "Tus pequeños detalles",
+        title: " Seus pequenos detalhes",
 
         text:
-            "Hay cosas que quizás tú haces sin darle importancia, pero que yo sí noto. Y justamente esas pequeñas cosas son las que terminan gustándome todavía más de ti."
+            "Eu presto atenção em cada detalhe seu, e se tivesse que escolher o mais bonito, com certeza seria o jeito lindo como você sorri com os olhos"
 
     }
 
@@ -188,10 +188,8 @@ function openReason(number) {
         reasons[number];
 
 
-    document.getElementById(
-        "reasonModalIcon"
-    ).innerText =
-        reason.icon;
+    document.getElementById("reasonModalIcon").className =
+        `modal-icon icon ${reason.icon}`;
 
 
     document.getElementById(
@@ -261,14 +259,19 @@ function openSurprise() {
 
 
 
-function createHeartExplosion() {
+const fallingSymbols = ["lily-mixed", "lily-pink", "lily-white", "heart"];
+const transitionSymbols = [...fallingSymbols, "heart", "sparkles"];
 
-    const symbols = [
-        "💛",
-        "🌻",
-        "🌼",
-        "✨"
-    ];
+function createDecoration(animation, symbols) {
+    const element = document.createElement("span");
+    const symbol = symbols[Math.floor(Math.random() * symbols.length)];
+    element.className = `icon ${animation} ${symbol}`;
+    element.setAttribute("aria-hidden", "true");
+    return element;
+}
+
+
+function createHeartExplosion() {
 
 
     for (
@@ -277,23 +280,7 @@ function createHeartExplosion() {
         i++
     ) {
 
-        const heart =
-            document.createElement(
-                "div"
-            );
-
-
-        heart.className =
-            "flying-heart";
-
-
-        heart.innerHTML =
-            symbols[
-                Math.floor(
-                    Math.random() *
-                    symbols.length
-                )
-            ];
+        const heart = createDecoration("flying-heart", transitionSymbols);
 
 
         heart.style.left =
@@ -399,36 +386,12 @@ function createPetals() {
 
 function createSinglePetal() {
 
-    const petal =
-        document.createElement(
-            "div"
-        );
+    const petal = createDecoration("petal", fallingSymbols);
 
 
-    petal.className =
-        "petal";
-
-
-    const flowers = [
-        "🌻",
-        "🌼",
-        "💛"
-    ];
-
-
-    petal.innerText =
-        flowers[
-            Math.floor(
-                Math.random() *
-                flowers.length
-            )
-        ];
-
-
-    petal.style.left =
-        Math.random() *
-        100 +
-        "vw";
+    // Más lirios en los laterales para dejar libre el centro de la carta.
+    const side = Math.random() < 0.5 ? "left" : "right";
+    petal.style[side] = (Math.random() ** 2 * 50) + "%";
 
 
     petal.style.fontSize =
@@ -479,12 +442,6 @@ setInterval(() => {
 
 function createTransitionHearts() {
 
-    const symbols = [
-        "💛",
-        "🌻",
-        "✨"
-    ];
-
 
     for (
         let i = 0;
@@ -492,23 +449,7 @@ function createTransitionHearts() {
         i++
     ) {
 
-        const element =
-            document.createElement(
-                "div"
-            );
-
-
-        element.className =
-            "flying-heart";
-
-
-        element.innerText =
-            symbols[
-                Math.floor(
-                    Math.random() *
-                    symbols.length
-                )
-            ];
+        const element = createDecoration("flying-heart", transitionSymbols);
 
 
         element.style.left =

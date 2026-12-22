@@ -1,3 +1,9 @@
+:root {
+    --pink: #ff9bc2;
+    --pink-ink: #ad2c63;
+    --pink-glow: 255, 105, 169;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -36,14 +42,13 @@ body {
 
     width: 100%;
     height: 100vh;
-
-    min-height: 600px;
+    height: 100dvh;
 
     display: flex;
 
     justify-content: center;
 
-    align-items: center;
+    align-items: safe center;
 
     padding: 40px 25px;
 
@@ -96,7 +101,7 @@ body {
 
         radial-gradient(
             circle at 50% 50%,
-            rgba(255, 204, 50, .10),
+            rgba(var(--pink-glow), .10),
             transparent 50%
         ),
 
@@ -127,7 +132,7 @@ body {
 
         radial-gradient(
             circle at center,
-            rgba(255, 205, 60, .18),
+            rgba(var(--pink-glow), .18),
             transparent 50%
         ),
 
@@ -142,7 +147,7 @@ body {
 
         radial-gradient(
             circle at center,
-            rgba(255, 208, 60, .25),
+            rgba(var(--pink-glow), .20),
             transparent 45%
         ),
 
@@ -179,7 +184,7 @@ h1 {
 
 h1 span {
 
-    color: #ffd447;
+    color: var(--pink);
 
 }
 
@@ -201,7 +206,7 @@ h2 {
 
 .mini-label {
 
-    color: #ffd447;
+    color: var(--pink);
 
     font-size: 12px;
 
@@ -216,7 +221,7 @@ h2 {
 
 .date {
 
-    color: #ffd447;
+    color: var(--pink);
 
     letter-spacing: 5px;
 
@@ -256,9 +261,27 @@ h2 {
 
 
 
+/* Las cinco posiciones siguen el orden de los dibujos en lirios.svg. */
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.16em;
+    background: url("img/lirios.svg") no-repeat;
+    background-size: 500% 100%;
+}
+
+.lily-mixed { background-position: 0% 50%; }
+.lily-pink  { background-position: 25% 50%; }
+.lily-white { background-position: 50% 50%; }
+.heart      { background-position: 75% 50%; }
+.sparkles   { background-position: 100% 50%; }
+
 .flower-big {
 
-    font-size: 90px;
+    font-size: 130px;
+
+    line-height: 1;
 
     margin-bottom: 25px;
 
@@ -302,7 +325,7 @@ h2 {
 
     border-radius: 50px;
 
-    background: #ffd447;
+    background: var(--pink);
 
     color: #18160d;
 
@@ -332,7 +355,7 @@ h2 {
 
     box-shadow:
         0 10px 35px
-        rgba(255, 212, 71, .25);
+        rgba(var(--pink-glow), .25);
 
 }
 
@@ -394,7 +417,7 @@ h2 {
 
 .signature span {
 
-    color: #9d7718;
+    color: var(--pink-ink);
 
 }
 
@@ -437,9 +460,9 @@ h2 {
 
     transform: translateY(-10px);
 
-    border-color: #ffd447;
+    border-color: var(--pink);
 
-    background: #222119;
+    background: #2c1b23;
 
 }
 
@@ -567,7 +590,7 @@ h2 {
 
     font-family: "Caveat", cursive;
 
-    color: #927017;
+    color: var(--pink-ink);
 
     font-size: 25px;
 
@@ -578,7 +601,9 @@ h2 {
 
 .surprise-flower {
 
-    font-size: 100px;
+    font-size: 130px;
+
+    line-height: 1;
 
     margin-bottom: 25px;
 
@@ -594,7 +619,7 @@ h2 {
 
     border: none;
 
-    background: #ffd447;
+    background: var(--pink);
 
     color: #18160d;
 
@@ -613,13 +638,19 @@ h2 {
 }
 
 
+.surprise-button .heart {
+    font-size: 1.25em;
+    margin-left: 4px;
+    filter: drop-shadow(0 0 1px white);
+}
+
 .surprise-button:hover {
 
     transform: scale(1.06);
 
     box-shadow:
         0 10px 40px
-        rgba(255,212,71,.3);
+        rgba(var(--pink-glow), .3);
 
 }
 
@@ -646,7 +677,7 @@ h2 {
 
 .final-page h2 span {
 
-    color: #ffd447;
+    color: var(--pink);
 
 }
 
@@ -671,13 +702,13 @@ h2 {
 }
 
 
-.final-highlight {
+.final-letter .final-highlight {
 
     font-family: "Caveat", cursive;
 
     font-size: 34px;
 
-    color: #ffd447 !important;
+    color: var(--pink);
 
 }
 
@@ -697,11 +728,15 @@ h2 {
 
 .final-flowers {
 
-    font-size: 25px;
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    font-size: 36px;
 
     margin-top: 35px;
-
-    letter-spacing: 10px;
 
 }
 
@@ -748,6 +783,9 @@ h2 {
     width: 100%;
 
     max-width: 500px;
+
+    max-height: 100%;
+    overflow-y: auto;
 
     padding: 50px 35px;
 
@@ -812,7 +850,9 @@ h2 {
 
     border: none;
 
-    background: #ffd447;
+    background: #ffdfed;
+
+    font-size: 23px;
 
     width: 45px;
 
@@ -837,6 +877,10 @@ h2 {
     z-index: 1500;
 
     overflow: hidden;
+
+    /* Las flores se ven mejor en los bordes sin tapar las dedicatorias. */
+    mask-image: linear-gradient(to right,
+        black 4%, rgba(0, 0, 0, .15) 23% 77%, black 96%);
 
 }
 
@@ -880,6 +924,8 @@ h2 {
 .flying-heart {
 
     position: fixed;
+
+    opacity: 0;
 
     pointer-events: none;
 
@@ -961,9 +1007,10 @@ h2 {
     }
 
 
-    .flower-big {
+    .flower-big,
+    .surprise-flower {
 
-        font-size: 70px;
+        font-size: 105px;
 
     }
 
@@ -1013,7 +1060,7 @@ h2 {
     }
 
 
-    .final-highlight {
+    .final-letter .final-highlight {
 
         font-size: 28px;
 
@@ -1027,7 +1074,7 @@ h2 {
 
     padding: 10px 20px;
 
-    border: 1px solid rgba(255, 212, 71, .5);
+    border: 1px solid rgba(var(--pink-glow), .5);
 
     background: transparent;
 
@@ -1048,9 +1095,9 @@ h2 {
 
 .home-button:hover {
 
-    color: #ffd447;
+    color: var(--pink);
 
-    border-color: #ffd447;
+    border-color: var(--pink);
 
     transform: translateY(-2px);
 

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1000 200" width="1000" height="200">
+    <defs>
+        <!-- Las tres variedades comparten la misma forma de pétalo. -->
+        <linearGradient id="bicolor">
+            <stop stop-color="#e8b4cc"/>
+            <stop offset=".09" stop-color="#fffafd"/>
+            <stop offset=".18" stop-color="#fff"/>
+            <stop offset=".3" stop-color="#ffabc9"/>
+            <stop offset=".48" stop-color="#ea347d"/>
+            <stop offset=".58" stop-color="#fb6098"/>
+            <stop offset=".74" stop-color="#ffb3ce"/>
+            <stop offset=".88" stop-color="#fff"/>
+            <stop offset="1" stop-color="#f6dbeb"/>
+        </linearGradient>
+        <linearGradient id="rosa">
+            <stop stop-color="#ee659d"/>
+            <stop offset=".14" stop-color="#ffa4c7"/>
+            <stop offset=".36" stop-color="#f65d9e"/>
+            <stop offset=".49" stop-color="#c81966"/>
+            <stop offset=".73" stop-color="#ff74aa"/>
+            <stop offset=".93" stop-color="#ffb3d4"/>
+            <stop offset="1" stop-color="#f579af"/>
+        </linearGradient>
+        <linearGradient id="blanco">
+            <stop stop-color="#d9cfdc"/>
+            <stop offset=".17" stop-color="#fff"/>
+            <stop offset=".45" stop-color="#f6f3f7"/>
+            <stop offset=".52" stop-color="#dbd6e2"/>
+            <stop offset=".82" stop-color="#fff"/>
+            <stop offset="1" stop-color="#eeebf4"/>
+        </linearGradient>
+        <linearGradient id="luz" x2="0" y2="1">
+            <stop stop-color="#fff" stop-opacity=".85"/>
+            <stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".72" stop-color="#8a1749" stop-opacity=".08"/>
+            <stop offset="1" stop-color="#641132" stop-opacity=".55"/>
+        </linearGradient>
+        <radialGradient id="centro" gradientUnits="userSpaceOnUse" r="35" cx="0" cy="0">
+            <stop stop-color="#8e7223"/>
+            <stop offset=".23" stop-color="#cdd76f"/>
+            <stop offset=".52" stop-color="#fff7ba" stop-opacity=".8"/>
+            <stop offset="1" stop-color="#fffbee" stop-opacity="0"/>
+        </radialGradient>
+        <path id="forma" d="M0 2 C-5 -12 -21 -24 -23 -45
+            C-25 -58 -19 -70 -13 -76 Q-14 -79 -8 -83 Q0 -88 10 -94
+            C5 -84 17 -76 18 -68 Q23 -65 23 -55 C28 -36 13 -22 8 -14 Z"/>
+        <g id="petalo">
+            <use xlink:href="#forma"/>
+            <use xlink:href="#forma" fill="url(#luz)"/>
+            <path fill="#fff" opacity=".43" d="M-22 -43 Q-23 -63 -9 -75
+                Q-10 -78 -4 -81 L10 -94 Q0 -88 -8 -83 Q-14 -79 -13 -76 Q-27 -64 -22 -43Z"/>
+            <path fill="currentColor" opacity=".18" d="M10 -94 Q8 -84 2 -79 Q-3 -70 0 -57
+                Q-6 -72 1 -81 Q7 -87 10 -94 M-3 -12 Q-14 -30 -17 -53 Q-18 -32 -3 -12"/>
+            <path fill="none" stroke="#fff" stroke-width="1" opacity=".45"
+                  d="M0 0 C3 -28 -8 -66 5 -85 M2 -13 Q13 -38 13 -65 M-3 -15 Q-14 -46 -9 -70"/>
+            <g fill="currentColor">
+                <ellipse cx="-5" cy="-30" rx="1.2" ry="2.3"/>
+                <ellipse cx="5" cy="-36" rx="1.4" ry="2"/>
+                <ellipse cx="-10" cy="-42" rx="1.3" ry="1.9"/>
+                <ellipse cx="10" cy="-46" rx="1.1" ry="1.7"/>
+                <ellipse cx="-4" cy="-49" rx="1.1" ry="1.8"/>
+                <circle cx="4" cy="-54" r="1.4"/>
+                <circle cx="-9" cy="-60" r=".9"/>
+                <circle cx="8" cy="-63" r=".8"/>
+                <circle cx="13" cy="-56" r=".8"/>
+                <circle cx="-14" cy="-52" r=".9"/>
+                <circle cx="0" cy="-41" r=".9"/>
+            </g>
+            <use xlink:href="#forma" fill="url(#centro)"/>
+        </g>
+        <g id="lirio">
+            <use xlink:href="#petalo" transform="rotate(59) scale(-.91 1.02)"/>
+            <use xlink:href="#petalo" transform="rotate(177) scale(-.94 .95)"/>
+            <use xlink:href="#petalo" transform="rotate(292) scale(-.93 1.03)"/>
+            <use xlink:href="#petalo" transform="rotate(-12) scale(1.16 1)"/>
+            <use xlink:href="#petalo" transform="rotate(109) scale(1.17 .96)"/>
+            <use xlink:href="#petalo" transform="rotate(224) scale(1.2 .98)"/>
+            <!-- Estambres arqueados y pistilo central. -->
+            <g stroke-linecap="round" fill="none">
+                <path stroke="#88502d" stroke-opacity=".3" stroke-width="3.5"
+                      d="M0 1 Q-13 -17 -32 -17 M0 1 Q-4 -25 -18 -34 M0 1 Q3 -24 10 -37
+                         M0 1 Q11 -18 29 -23 M0 1 Q16 -7 34 4 M0 1 Q-13 -2 -25 9"/>
+                <path stroke="#fff7c5" stroke-width="2.5"
+                      d="M0 0 Q-13 -18 -32 -18 M0 0 Q-4 -26 -18 -35 M0 0 Q3 -25 10 -38
+                         M0 0 Q11 -19 29 -24 M0 0 Q16 -8 34 3 M0 0 Q-13 -3 -25 8"/>
+                <path stroke="#c0c85c" stroke-width="3" d="M0 0 Q-5 -20 0 -44"/>
+            </g>
+            <g fill="#73283a" stroke="#b4513b" stroke-width="1">
+                <ellipse rx="7.6" ry="2.6" transform="translate(-32 -18) rotate(74)"/>
+                <ellipse rx="7.2" ry="2.6" transform="translate(-18 -35) rotate(-29)"/>
+                <ellipse rx="7.5" ry="2.6" transform="translate(10 -38) rotate(34)"/>
+                <ellipse rx="7" ry="2.7" transform="translate(29 -24) rotate(58)"/>
+                <ellipse rx="7" ry="2.6" transform="translate(34 3) rotate(-68)"/>
+                <ellipse rx="7.2" ry="2.7" transform="translate(-25 8) rotate(55)"/>
+            </g>
+            <circle cy="-44" r="3.5" fill="#a7a943"/>
+        </g>
+        <linearGradient id="corazon" x2=".3" y2="1">
+            <stop stop-color="#ffb4d4"/>
+            <stop offset=".45" stop-color="#ff70a9"/>
+            <stop offset="1" stop-color="#ed307b"/>
+        </linearGradient>
+        <path id="destello" d="M0 -50 Q5 -4 36 0 Q5 4 0 50 Q-5 4 -36 0 Q-5 -4 0 -50"/>
+    </defs>
+
+    <!-- Cada icono ocupa una celda de 200 × 200. -->
+    <use xlink:href="#lirio" x="100" y="100" fill="url(#bicolor)" color="#9d154c"/>
+    <use xlink:href="#lirio" x="300" y="100" fill="url(#rosa)" color="#8d1248"/>
+    <use xlink:href="#lirio" x="500" y="100" fill="url(#blanco)" color="#cdc2c9"/>
+    <g transform="translate(700 100)">
+        <path fill="url(#corazon)" stroke="#e84287" stroke-width="4"
+              d="M0 82 C-17 69 -90 24 -90 -26 C-90 -78 -29 -97 0 -52
+                 C29 -97 90 -78 90 -26 C90 24 17 69 0 82Z"/>
+        <path fill="none" stroke="#ffe7f2" stroke-width="10" stroke-linecap="round"
+              d="M-69 -25 Q-67 -50 -44 -54"/>
+    </g>
+    <g fill="url(#corazon)" transform="translate(900 100)">
+        <use xlink:href="#destello" transform="translate(24 -4) scale(1.6)"/>
+        <use xlink:href="#destello" transform="translate(-48 -49) scale(.8)"/>
+        <use xlink:href="#destello" transform="translate(-51 46) scale(.63)"/>
+    </g>
+</svg>
