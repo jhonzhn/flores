@@ -138,7 +138,7 @@ const reasons = {
         title: "O seu sorriso",
 
         text:
-            "Eu amo fazer de tudo para ver o seu sorriso; ele me faz sentir o homem mais feliz domundo"
+            "Eu amo fazer de tudo para ver o seu sorriso; ele me faz sentir o homem mais feliz do mundo"
 
     },
 
@@ -162,7 +162,7 @@ const reasons = {
         title: "Como você me faz sentir",
 
         text:
-            "Você me acalma e me faz alguém melhor só por estar na minha vida. Sou muito grato a você, meu mor."
+            "Você me acalma e me faz alguém melhor só por estar na minha vida. Sou muito grato a você, meu amor."
 
     },
 
